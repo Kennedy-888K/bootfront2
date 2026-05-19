@@ -4,11 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" integrity="sha256-pdY4ejLKO67E0CM2tbPtq1DJ3VGDVVdqAR6j3ZwdiE4=" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        integrity="sha256-pdY4ejLKO67E0CM2tbPtq1DJ3VGDVVdqAR6j3ZwdiE4=" crossorigin="anonymous">
     <title>BootFront</title>
     <style>
-
         body {
             background-color: black;
             background-image: url("img/background.png");
@@ -17,6 +18,7 @@
             background-size: cover;
             background-attachment: fixed;
         }
+
         /* Links do footer */
 
         body>footer a {
@@ -36,11 +38,17 @@
             padding-left: 1rem;
         }
 
-body> main{
-    background-color: rgba(255,255,255,.95);
-}
+        body>main {
+            background-color: rgba(255, 255, 255, .95);
+        }
+
         .template-aside {
             background-color: #e3e3e3;
+        }
+
+ #contact-form:invalid button {
+            pointer-events: none;
+            opacity: 0.65;
         }
 
         @media screen and (min-width: 768px) {
@@ -58,7 +66,7 @@ body> main{
     <header class="bg-dark fixed-top">
         <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
             <div class="container">
-                <a class="navbar-brand" href="javascript:void(0)">
+                <a class="navbar-brand" href="index.html">
                     <h1 class="m-0 fs-4">Boot<i class="bi bi-bootstrap text-warning m-1"></i>Front</h1>
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
@@ -67,38 +75,38 @@ body> main{
                 <div class="collapse navbar-collapse" id="mynavbar">
                     <ul class="navbar-nav me-auto">
                         <li class="nav-item">
-                            <a class="nav-link" href="javascript:void(0)">Ínicio</a>
+                            <a class="nav-link" href="index.html">Ínicio</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="javascript:void(0)">Lista</a>
+                            <a class="nav-link" href="list.html">Lista</a>
                         </li>
                         <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Sobre</a>
+                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                                data-bs-toggle="dropdown">Sobre</a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Faça Contato</a></li>
-                                <li><a class="dropdown-item" href="#">Sobre o Site</a></li>
-                                <li><a class="dropdown-item" href="#">Sobre o Autor</a></li>
+                                <li><a class="dropdown-item" href="contacts.html">Faça Contato</a></li>
+                                <li><a class="dropdown-item" href="about-site.html">Sobre o Site</a></li>
+                                <li><a class="dropdown-item" href="about-author.html">Sobre o Autor</a></li>
                                 <li>
                                     <hr class="dropdown-divider">
                                 </li>
-                                <li><a class="dropdown-item" href="#">Políticas de Privacidade</a></li>
+                                <li><a class="dropdown-item" href="privacy.html">Políticas de Privacidade</a></li>
                             </ul>
                         </li>
                     </ul>
-                   ```html id="t7s29s"
-```html id="1lfy2m"
-<form action="search/" method="get" class="d-flex mt-2 mt-sm-0">
-    <div class="input-group">
-        <input class="form-control" type="search" placeholder="Pesquisar..." name="q">
 
-        <button class="btn btn-warning text-white" type="button">
-            <i class="bi bi-search"></i>
-        </button>
-    </div>
-</form>
-```
+                    <form action="search/" method="get" class="d-flex mt-2 mt-sm-0">
+                        <div class="input-group">
+                            <input class="form-control" type="search" placeholder="Pesquisar..." name="q">
 
-```
+                            <button class="btn btn-warning text-white" type="submit">
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </div>
+                    </form>
+                    ```
+
+                    ```
 
                 </div>
             </div>
@@ -108,30 +116,25 @@ body> main{
     <main class="container pt-4 mt-5 d-flex flex-column flex-md-row flex-grow-1">
 
         <section class="p-3 flex-grow-1">
-            <h2>Título</h2>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed omnis iste ipsum vel impedit magnam recusandae ut aperiam explicabo ex praesentium perferendis repudiandae cupiditate, voluptatibus saepe facilis facere nisi assumenda.</p>
+
+            <h2>Listagem</h2>
+<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit iste et quas repellendus quisquam repellat libero tenetur odit voluptates provident, delectus minima. Hic dolore voluptatem, laudantium sunt in harum veritatis.</p>
+           
+
         </section>
 
+
+
         <aside class="template-aside flex-md-shrink-0 p-3 mb-3 rounded shadow-sm"
-       style="background-color: #343a40; color: white;">
+            style="background-color: #343a40; color: white;">
 
-    <h3>Conteúdo Complementar</h3>
+            <h3>Conteúdo Complementar</h3>
 
-    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-    Quidem adipisci eaque at suscipit quisquam officiis molestiae
-    aliquid! Minus quis tempore omnis corporis ipsam!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Quidem adipisci eaque at suscipit quisquam officiis molestiae
+            aliquid! Minus quis tempore omnis corporis ipsam!
 
-</aside>
+        </aside>
 
     </main>
 
@@ -219,21 +222,23 @@ body> main{
         </div>
 
         <div class="container d-flex justify-content-between align-items-center border-top">
-    
-    <a href="index.html" class="text-warning">
-        <i class="bi bi-house-door-fill fs-2"></i>
-    </a>
 
-    <div class="text-white">&copy; 2026 Bernardo Gabriel</div>
+            <a href="index.html" class="text-warning">
+                <i class="bi bi-house-door-fill fs-2"></i>
+            </a>
 
-    <a href="#top" class="text-warning">
-        <i class="bi bi-arrow-up-square-fill fs-2"></i>
-    </a>
+            <div class="text-white">&copy; 2026 Bernardo Gabriel</div>
 
-</div>
+            <a href="#top" class="text-warning">
+                <i class="bi bi-arrow-up-square-fill fs-2"></i>
+            </a>
+
+        </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>
